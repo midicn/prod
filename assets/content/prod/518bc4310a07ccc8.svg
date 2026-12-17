@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">录音链导论：流程与核对点</title>
+  <desc id="desc">自绘流程图：根据正文可执行步骤整理出 5 个环节，下方提示每一步留下可复查证据。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="72" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="34" font-weight="700" fill="#1f2937">录音链导论：流程与核对点</text>
+  <text x="64" y="110" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="17" fill="#5b6470">The Recording Chain · workflow and checkpoints</text>
+  <rect x="64" y="148" width="1072" height="500" rx="20" fill="#ffffff" stroke="#d8d3ca" stroke-width="2"/>
+  <rect x="974" y="160" width="136" height="30" rx="15" fill="#efeae2"/>
+  <text x="1042.0" y="180" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="13" fill="#6b5a45">录音与声学 · A4</text>
+  <rect x="81" y="206" width="193" height="328" rx="16" fill="#fdf3ee" stroke="#c65d3b" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="81" y="206" width="193" height="8" rx="4" fill="#c65d3b"/>
+  <circle cx="111" cy="252" r="18" fill="#c65d3b"/>
+  <text x="111" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">1</text>
+  <text x="139" y="250" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="700" fill="#c65d3b">第 1 步</text>
+  <text x="139" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">STEP 1</text>
+  <text x="99" y="314" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">按房间、话筒、话放</text>
+  <text x="99" y="342" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">、转换器的顺序检查</text>
+  <text x="99" y="370" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">每一环是否通，起…</text>
+  <line x1="99" y1="490" x2="256" y2="490" stroke="#c65d3b" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="99" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#5b6470">留下：听感 / 参数 / 文件</text>
+  <path d="M 278 362.0 L 288 370.0 L 278 378.0" fill="none" stroke="#9aa1a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="292" y="206" width="193" height="328" rx="16" fill="#eef5f9" stroke="#356a8a" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="292" y="206" width="193" height="8" rx="4" fill="#356a8a"/>
+  <circle cx="322" cy="252" r="18" fill="#356a8a"/>
+  <text x="322" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">2</text>
+  <text x="350" y="250" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="700" fill="#356a8a">第 2 步</text>
+  <text x="350" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">STEP 2</text>
+  <text x="310" y="314" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">先定距离，起点是让</text>
+  <text x="310" y="342" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">直达声明显强于房间</text>
+  <text x="310" y="370" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">声的位置，</text>
+  <line x1="310" y1="490" x2="467" y2="490" stroke="#356a8a" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="310" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#5b6470">留下：听感 / 参数 / 文件</text>
+  <path d="M 489 362.0 L 499 370.0 L 489 378.0" fill="none" stroke="#9aa1a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="503" y="206" width="193" height="328" rx="16" fill="#eef7f1" stroke="#3f7d5a" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="503" y="206" width="193" height="8" rx="4" fill="#3f7d5a"/>
+  <circle cx="533" cy="252" r="18" fill="#3f7d5a"/>
+  <text x="533" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">3</text>
+  <text x="561" y="250" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="700" fill="#3f7d5a">第 3 步</text>
+  <text x="561" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">STEP 3</text>
+  <text x="521" y="314" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">再定高度与角度，起</text>
+  <text x="521" y="342" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">点是避开话筒轴向最</text>
+  <text x="521" y="370" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">亮的高频和地面反…</text>
+  <line x1="521" y1="490" x2="678" y2="490" stroke="#3f7d5a" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="521" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#5b6470">留下：听感 / 参数 / 文件</text>
+  <path d="M 700 362.0 L 710 370.0 L 700 378.0" fill="none" stroke="#9aa1a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="714" y="206" width="193" height="328" rx="16" fill="#fbf1eb" stroke="#9f452b" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="714" y="206" width="193" height="8" rx="4" fill="#9f452b"/>
+  <circle cx="744" cy="252" r="18" fill="#9f452b"/>
+  <text x="744" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">4</text>
+  <text x="772" y="250" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="700" fill="#9f452b">第 4 步</text>
+  <text x="772" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">STEP 4</text>
+  <text x="732" y="314" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">最后定增益，起点是</text>
+  <text x="732" y="342" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">让演奏最强处峰值落</text>
+  <text x="732" y="370" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">在 -12 至 -6 d…</text>
+  <line x1="732" y1="490" x2="889" y2="490" stroke="#9f452b" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="732" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#5b6470">留下：听感 / 参数 / 文件</text>
+  <path d="M 911 362.0 L 921 370.0 L 911 378.0" fill="none" stroke="#9aa1a9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="925" y="206" width="193" height="328" rx="16" fill="#f2f1fa" stroke="#5f5a8a" stroke-width="1.5" stroke-opacity="0.35"/>
+  <rect x="925" y="206" width="193" height="8" rx="4" fill="#5f5a8a"/>
+  <circle cx="955" cy="252" r="18" fill="#5f5a8a"/>
+  <text x="955" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#ffffff">5</text>
+  <text x="983" y="250" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14" font-weight="700" fill="#5f5a8a">第 5 步</text>
+  <text x="983" y="270" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">STEP 5</text>
+  <text x="943" y="314" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">48V 只给需要它的</text>
+  <text x="943" y="342" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">电容话筒；铝带话筒</text>
+  <text x="943" y="370" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="18" fill="#26303b">先查说明书，</text>
+  <line x1="943" y1="490" x2="1100" y2="490" stroke="#5f5a8a" stroke-opacity="0.25" stroke-width="1.5"/>
+  <text x="943" y="516" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="12.5" fill="#5b6470">留下：听感 / 参数 / 文件</text>
+  <text x="88" y="700" font-family="'Noto Sans SC', 'Microsoft YaHei', system-ui, sans-serif" font-size="14.5" fill="#5b6470">按正文的可执行步骤走一遍：每一步都记录听感、参数或导出文件，遇到不符合预期的结果，先回到「失败案例与排查」核对条件再继续。</text>
+  <text x="1112" y="700" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#8a8f98">midicn · 原创示意 · CC BY 4.0</text>
+</svg>

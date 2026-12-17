@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">音频与音乐制作知识地图</title>
+  <desc id="desc">从工作流与编曲、配音与录音、混音与母带，到工具、硬件、AI 与交付的九段制作路线图。</desc>
+  <rect width="1200" height="720" fill="#f9f8f4"/>
+  <text x="64" y="72" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="34" font-weight="700" fill="#1f2937">音频与音乐制作：九段路线图</text>
+  <text x="64" y="110" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="17" fill="#5b6470">Audio &amp; Music Production · a nine-stage roadmap</text>
+  <rect x="64" y="148" width="1072" height="500" rx="20" fill="#ffffff" stroke="#d8d3ca" stroke-width="2"/>
+  <rect x="88" y="174" width="316" height="128" rx="14" fill="#fdf3ee" stroke="#c65d3b" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="88" y="174" width="8" height="128" rx="4" fill="#c65d3b"/>
+  <text x="112" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#c65d3b">A1–A3</text>
+  <text x="112" y="232" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">工作流与编曲</text>
+  <text x="112" y="258" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">需求、轨道、自动化、编曲与人声写作</text>
+  <text x="112" y="280" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">，先把结构搭稳。</text>
+  <rect x="428" y="174" width="316" height="128" rx="14" fill="#eef5f9" stroke="#356a8a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="428" y="174" width="8" height="128" rx="4" fill="#356a8a"/>
+  <text x="452" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#356a8a">A4–A5</text>
+  <text x="452" y="232" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">录音与房间</text>
+  <text x="452" y="258" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">麦克风、声学与监听，处理声音进入系</text>
+  <text x="452" y="280" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">统之前的部分。</text>
+  <rect x="768" y="174" width="316" height="128" rx="14" fill="#eef7f1" stroke="#3f7d5a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="768" y="174" width="8" height="128" rx="4" fill="#3f7d5a"/>
+  <text x="792" y="204" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#3f7d5a">A6–A7</text>
+  <text x="792" y="232" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">混音与效果</text>
+  <text x="792" y="258" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">总线、动态、均衡、空间与合成，把素</text>
+  <text x="792" y="280" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">材合成一个整体。</text>
+  <rect x="88" y="324" width="316" height="128" rx="14" fill="#fbf1eb" stroke="#9f452b" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="88" y="324" width="8" height="128" rx="4" fill="#9f452b"/>
+  <text x="112" y="354" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#9f452b">A8–D</text>
+  <text x="112" y="382" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">母带与交付</text>
+  <text x="112" y="408" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">响度、DDP、分轨与客户交付，让成</text>
+  <text x="112" y="430" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">品能被使用。</text>
+  <rect x="428" y="324" width="316" height="128" rx="14" fill="#f2f1fa" stroke="#5f5a8a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="428" y="324" width="8" height="128" rx="4" fill="#5f5a8a"/>
+  <text x="452" y="354" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#5f5a8a">A9</text>
+  <text x="452" y="382" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">影视游戏</text>
+  <text x="452" y="408" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">画面、时间码与互动音频，按镜头和状</text>
+  <text x="452" y="430" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">态组织音乐。</text>
+  <rect x="768" y="324" width="316" height="128" rx="14" fill="#e9f5f4" stroke="#2f7d7a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="768" y="324" width="8" height="128" rx="4" fill="#2f7d7a"/>
+  <text x="792" y="354" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#2f7d7a">B1–B3</text>
+  <text x="792" y="382" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">MIDI 与合成</text>
+  <text x="792" y="408" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">事件、时钟、音序、合成与调制，理解</text>
+  <text x="792" y="430" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">数字乐器的语法。</text>
+  <rect x="88" y="474" width="316" height="128" rx="14" fill="#f8f0e6" stroke="#8a5a2b" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="88" y="474" width="8" height="128" rx="4" fill="#8a5a2b"/>
+  <text x="112" y="504" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#8a5a2b">B4–B5</text>
+  <text x="112" y="532" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">采样与硬件</text>
+  <text x="112" y="558" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">抗混叠、位深、接口与文件格式，核对</text>
+  <text x="112" y="580" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">信号的每一段。</text>
+  <rect x="428" y="474" width="316" height="128" rx="14" fill="#f5ecf2" stroke="#7a4a6a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="428" y="474" width="8" height="128" rx="4" fill="#7a4a6a"/>
+  <text x="452" y="504" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#7a4a6a">B6–B7</text>
+  <text x="452" y="532" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">记谱与 AI</text>
+  <text x="452" y="558" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">总谱、文本记谱与 AI 边界，把权</text>
+  <text x="452" y="580" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">利和写法放回流程。</text>
+  <rect x="768" y="474" width="316" height="128" rx="14" fill="#ecf1f8" stroke="#3f5f8a" stroke-width="1.5" stroke-opacity="0.45"/>
+  <rect x="768" y="474" width="8" height="128" rx="4" fill="#3f5f8a"/>
+  <text x="792" y="504" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#3f5f8a">C</text>
+  <text x="792" y="532" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="19" font-weight="700" fill="#1f2937">工具与场景</text>
+  <text x="792" y="558" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">DAW、监听、插件与具体任务，按需</text>
+  <text x="792" y="580" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="13.5" fill="#4b5563">要回到操作步骤。</text>
+  <text x="88" y="628" font-family="'Noto Sans SC','Microsoft YaHei',system-ui,sans-serif" font-size="14" fill="#5b6470">读法：先按路线定位问题，再进入对应条目；每条目都给出可执行步骤、案例、排查与验收。</text>
+  <text x="1112" y="628" text-anchor="end" font-family="system-ui,sans-serif" font-size="12" fill="#8a8f98">midicn · 原创示意 · CC BY 4.0</text>
+</svg>
