@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="title desc">
+  <title id="title">Wwise workflow and checkpoints</title>
+  <desc id="desc">Original workflow diagram with 5 stages and a checkpoint prompt for each.</desc>
+<style>
+    .numtxt{fill:#ffffff}.bg{fill:#f9f8f4}.panel{fill:#ffffff;stroke:#d8d3ca}.ink{fill:#1f2937}.sub{fill:#4d5560}.muted{fill:#6f7680}.chipb{fill:#efeae2}.chipt{fill:#5f4f3a}.arrow{stroke:#7c848e}
+    .a0{fill:#c65d3b}.a1{fill:#356a8a}.a2{fill:#3f7d5a}.a3{fill:#9f452b}.a4{fill:#5f5a8a}
+    .t0{fill:#fdf3ee;stroke:#c65d3b}.t1{fill:#eef5f9;stroke:#356a8a}.t2{fill:#eef7f1;stroke:#3f7d5a}.t3{fill:#fbf1eb;stroke:#9f452b}.t4{fill:#f2f1fa;stroke:#5f5a8a}
+    @media (prefers-color-scheme: dark){
+      .numtxt{fill:#1b1719}.bg{fill:#1b1719}.panel{fill:#252024;stroke:#4c4247}.ink{fill:#f2ecee}.sub{fill:#cfc4c8}.muted{fill:#a99fa4}.chipb{fill:#342d31}.chipt{fill:#e0d2d7}.arrow{stroke:#b5aab0}
+      .a0{fill:#e08b6e}.a1{fill:#7fb1cc}.a2{fill:#7dbba0}.a3{fill:#de917b}.a4{fill:#a7a1d6}
+      .t0{fill:#35231f;stroke:#e08b6e}.t1{fill:#1e2c35;stroke:#7fb1cc}.t2{fill:#1f3028;stroke:#7dbba0}.t3{fill:#33201a;stroke:#de917b}.t4{fill:#292735;stroke:#a7a1d6}
+    }
+  </style>
+  <rect class="bg" width="1200" height="720" rx="18"/>
+  <text x="56" y="72" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="38" font-weight="700" class="ink">Wwise workflow &amp; checks</text>
+  <text x="56" y="112" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="20" class="sub">Wwise · Prod tools</text>
+  <rect class="panel" x="56" y="144" width="1088" height="472" rx="20" stroke-width="2"/>
+  <rect class="chipb" x="846" y="158" width="274" height="32" rx="16"/>
+  <text x="983.0" y="180" text-anchor="middle" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="15" class="chipt">Production method · Audiokinetic</text>
+  <rect class="t0" x="81" y="196" width="193" height="356" rx="16" stroke-width="2"/>
+  <rect class="a0" x="81" y="196" width="193" height="8" rx="4"/>
+  <circle class="a0" cx="113" cy="240" r="19"/>
+  <text x="113" y="247" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" class="numtxt">1</text>
+  <text x="141" y="238" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" class="ink">Step 1</text>
+  <text x="141" y="258" font-family="system-ui, sans-serif" font-size="12.5" class="muted">STAGE 1</text>
+  <text x="97" y="300" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Finish</text>
+  <text x="97" y="331" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">assets, loop</text>
+  <text x="97" y="362" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">points and a</text>
+  <text x="97" y="393" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">first mix in</text>
+  <text x="97" y="424" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">the DA…</text>
+  <line x1="97" y1="510" x2="258" y2="510" class="a0" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="97" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" class="sub">Log note / setting / file</text>
+  <path d="M 278 365.0 L 288 374.0 L 278 383.0" fill="none" class="arrow" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="t1" x="292" y="196" width="193" height="356" rx="16" stroke-width="2"/>
+  <rect class="a1" x="292" y="196" width="193" height="8" rx="4"/>
+  <circle class="a1" cx="324" cy="240" r="19"/>
+  <text x="324" y="247" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" class="numtxt">2</text>
+  <text x="352" y="238" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" class="ink">Step 2</text>
+  <text x="352" y="258" font-family="system-ui, sans-serif" font-size="12.5" class="muted">STAGE 2</text>
+  <text x="308" y="300" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Agree Event</text>
+  <text x="308" y="331" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">names and</text>
+  <text x="308" y="362" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">the calling</text>
+  <text x="308" y="393" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">interface</text>
+  <text x="308" y="424" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">with pro…</text>
+  <line x1="308" y1="510" x2="469" y2="510" class="a1" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="308" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" class="sub">Log note / setting / file</text>
+  <path d="M 489 365.0 L 499 374.0 L 489 383.0" fill="none" class="arrow" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="t2" x="503" y="196" width="193" height="356" rx="16" stroke-width="2"/>
+  <rect class="a2" x="503" y="196" width="193" height="8" rx="4"/>
+  <circle class="a2" cx="535" cy="240" r="19"/>
+  <text x="535" y="247" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" class="numtxt">3</text>
+  <text x="563" y="238" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" class="ink">Step 3</text>
+  <text x="563" y="258" font-family="system-ui, sans-serif" font-size="12.5" class="muted">STAGE 3</text>
+  <text x="519" y="300" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Import the</text>
+  <text x="519" y="331" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">two-layer</text>
+  <text x="519" y="362" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">loop, build</text>
+  <text x="519" y="393" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Events and</text>
+  <text x="519" y="424" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">containe…</text>
+  <line x1="519" y1="510" x2="680" y2="510" class="a2" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="519" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" class="sub">Log note / setting / file</text>
+  <path d="M 700 365.0 L 710 374.0 L 700 383.0" fill="none" class="arrow" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="t3" x="714" y="196" width="193" height="356" rx="16" stroke-width="2"/>
+  <rect class="a3" x="714" y="196" width="193" height="8" rx="4"/>
+  <circle class="a3" cx="746" cy="240" r="19"/>
+  <text x="746" y="247" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" class="numtxt">4</text>
+  <text x="774" y="238" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" class="ink">Step 4</text>
+  <text x="774" y="258" font-family="system-ui, sans-serif" font-size="12.5" class="muted">STAGE 4</text>
+  <text x="730" y="300" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Land the</text>
+  <text x="730" y="331" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">switch on a</text>
+  <text x="730" y="362" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">bar line as</text>
+  <text x="730" y="393" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">a starting</text>
+  <text x="730" y="424" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">practice…</text>
+  <line x1="730" y1="510" x2="891" y2="510" class="a3" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="730" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" class="sub">Log note / setting / file</text>
+  <path d="M 911 365.0 L 921 374.0 L 911 383.0" fill="none" class="arrow" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect class="t4" x="925" y="196" width="193" height="356" rx="16" stroke-width="2"/>
+  <rect class="a4" x="925" y="196" width="193" height="8" rx="4"/>
+  <circle class="a4" cx="957" cy="240" r="19"/>
+  <text x="957" y="247" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" class="numtxt">5</text>
+  <text x="985" y="238" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" class="ink">Step 5</text>
+  <text x="985" y="258" font-family="system-ui, sans-serif" font-size="12.5" class="muted">STAGE 5</text>
+  <text x="941" y="300" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Route</text>
+  <text x="941" y="331" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">footsteps</text>
+  <text x="941" y="362" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">through a</text>
+  <text x="941" y="393" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">material</text>
+  <text x="941" y="424" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="22" class="ink">Switch and…</text>
+  <line x1="941" y1="510" x2="1102" y2="510" class="a4" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="941" y="536" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="13.5" class="sub">Log note / setting / file</text>
+  <text x="64" y="682" font-family="system-ui, 'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="16.5" class="sub">Follow the article steps and log a listening note, setting or exported file at every stage; when the result misses the target, check the failure notes before continuing.</text>
+  <text x="1136" y="696" text-anchor="end" font-family="system-ui, sans-serif" font-size="12.5" class="muted">midicn · original diagram · CC BY 4.0</text>
+</svg>
