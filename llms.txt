@@ -24,11 +24,11 @@ This curated discovery index grants no model-training or third-party material ri
 - [包络 ADSR · 音频与音乐制作](https://prod.midicn.com/adsr-envelope/): 四个时间段，决定音头、持续与余音的形状。
 - [AI 母带的边界 · 音频与音乐制作](https://prod.midicn.com/ai-mastering-limits/): 自动母带能对齐响度与音色，补不了混音和结构上的问题。
 - [AI 记谱与转写 · 音频与音乐制作](https://prod.midicn.com/ai-notation-transcription/): AI 记谱把演奏或音频转成谱面，量化与分句是主要误差来源。
+- [专辑视觉制作协调 · 音频与音乐制作](https://prod.midicn.com/album-artwork-coordination/): 专辑封面、内页与流媒体缩略图需要与音频母带、曲目顺序、发行时间同步推进。
 - [曲序与间隔 · 音频与音乐制作](https://prod.midicn.com/album-sequencing-and-gaps/): 曲序与间隔决定专辑的呼吸，也决定听众如何进入下一首。
 - [抗混叠 · 音频与音乐制作](https://prod.midicn.com/anti-aliasing/): 采样前压掉超上限的高频，防止它们折回成假声。
 - [为人声留位 · 音频与音乐制作](https://prod.midicn.com/arrangement-for-vocal/): 人声听不清，多半是伴奏在同一频段和同一时刻做了太多事。
 - [编曲与作曲的分界 · 音频与音乐制作](https://prod.midicn.com/arranging-vs-composition/): 作曲定骨架，编曲定载体；先分清哪些改动会改变作品身份。
-- [奏法切换的工程做法 · 音频与音乐制作](https://prod.midicn.com/articulation-switching/): 键位、控制器还是映射表，选错一条，换奏法就会吃掉音头。
 
 ## English
 

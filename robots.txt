@@ -36,6 +36,7 @@ Disallow: /audio-metadata/
 Disallow: /en/audio-metadata/
 Disallow: /audio-restoration/
 Disallow: /en/audio-restoration/
+Disallow: /en/band-rehearsal-prep/
 Disallow: /beyerdynamic-headphones/
 Disallow: /en/beyerdynamic-headphones/
 Disallow: /en/bit-depth-and-noise-floor/
@@ -44,7 +45,6 @@ Disallow: /en/buffer-size/
 Disallow: /en/client-feedback/
 Disallow: /en/clocking-and-sync/
 Disallow: /en/collaboration-and-handoff/
-Disallow: /en/common-mix-mistakes/
 Disallow: /en/delivery-checklist/
 Disallow: /en/ear-protection-and-monitoring-hygiene/
 Disallow: /eq-q-factor/
@@ -127,7 +127,6 @@ Disallow: /symbolic-music-generation/
 Disallow: /en/symbolic-music-generation/
 Disallow: /tablature-and-chord-charts/
 Disallow: /en/tablature-and-chord-charts/
-Disallow: /en/track-naming-and-color/
 Disallow: /en/universal-audio-apollo/
 Disallow: /en/vital/
 Disallow: /404.html
@@ -154,6 +153,7 @@ Disallow: /audio-metadata/
 Disallow: /en/audio-metadata/
 Disallow: /audio-restoration/
 Disallow: /en/audio-restoration/
+Disallow: /en/band-rehearsal-prep/
 Disallow: /beyerdynamic-headphones/
 Disallow: /en/beyerdynamic-headphones/
 Disallow: /en/bit-depth-and-noise-floor/
@@ -162,7 +162,6 @@ Disallow: /en/buffer-size/
 Disallow: /en/client-feedback/
 Disallow: /en/clocking-and-sync/
 Disallow: /en/collaboration-and-handoff/
-Disallow: /en/common-mix-mistakes/
 Disallow: /en/delivery-checklist/
 Disallow: /en/ear-protection-and-monitoring-hygiene/
 Disallow: /eq-q-factor/
@@ -245,7 +244,6 @@ Disallow: /symbolic-music-generation/
 Disallow: /en/symbolic-music-generation/
 Disallow: /tablature-and-chord-charts/
 Disallow: /en/tablature-and-chord-charts/
-Disallow: /en/track-naming-and-color/
 Disallow: /en/universal-audio-apollo/
 Disallow: /en/vital/
 Disallow: /404.html
